@@ -3,6 +3,12 @@
 ###############################################################################
 * text=auto
 
+# C++ 源文件在工作区也一律用 LF（覆盖系统级 core.autocrlf=true，否则检出时会被改回 CRLF）
+*.cpp   text eol=lf
+*.cppm  text eol=lf
+*.h     text eol=lf
+*.hpp   text eol=lf
+
 ###############################################################################
 # Set default behavior for command prompt diff.
 #
